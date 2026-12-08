@@ -1,0 +1,33 @@
+item_id|category_id|item_name|description|price|available
+1|1|Chocolate Cake|Rich chocolate cream delicious cake|1500.0|Y
+2|1|Vanilla Cake|Soft vanilla birthday cake|1200.0|Y
+3|1|Black Forest Cake|Chocolate cake with cherries|1800.0|Y
+4|1|Red Velvet Cake|Red velvet cream cake|2000.0|N
+5|2|Chocolate Cupcake|Chocolate flavoured cupcake|250.0|Y
+6|2|Vanilla Cupcake|Vanilla cream cupcake|220.0|Y
+7|2|Strawberry Cupcake|Strawberry flavoured cupcake|280.0|Y
+8|2|Oreo Cupcake|Oreo cream cupcake|300.0|N
+9|3|Chocolate Cookies|Chocolate chip cookies|500.0|Y
+10|3|Butter Cookies|Fresh butter cookies|400.0|Y
+11|3|Almond Cookies|Cookies with almonds|550.0|Y
+12|3|Coconut Cookies|Coconut flavoured cookies|450.0|N
+13|4|Fresh Bread|Freshly baked white bread|200.0|Y
+14|4|Brown Bread|Healthy brown bread|250.0|Y
+15|4|Garlic Bread|Bread with garlic flavour|350.0|Y
+16|4|Cheese Bread|Bread filled with cheese|400.0|N
+17|5|Chocolate Pastry|Chocolate cream pastry|300.0|Y
+18|5|Pineapple Pastry|Pineapple cream pastry|280.0|Y
+19|5|Black Forest Pastry|Chocolate and cherry pastry|350.0|Y
+20|5|Strawberry Pastry|Strawberry cream pastry|320.0|N
+21|6|Chocolate Donut|Donut with chocolate topping|180.0|Y
+22|6|Glazed Donut|Classic glazed donut|150.0|Y
+23|6|Strawberry Donut|Donut with strawberry topping|200.0|Y
+24|6|Cream Donut|Donut filled with cream|220.0|N
+25|7|Butter Biscuits|Crispy butter biscuits|350.0|Y
+26|7|Jeera Biscuits|Cumin flavoured biscuits|300.0|Y
+27|7|Chocolate Biscuits|Chocolate flavoured biscuits|400.0|Y
+28|7|Coconut Biscuits|Coconut flavoured biscuits|380.0|N
+29|8|Chocolate Brownie|Classic chocolate brownie|250.0|Y
+30|8|Walnut Brownie|Chocolate brownie with walnuts|320.0|Y
+31|8|Fudge Brownie|Rich chocolate fudge brownie|350.0|Y
+32|8|Oreo Brownie|Chocolate brownie with Oreo|380.0|N

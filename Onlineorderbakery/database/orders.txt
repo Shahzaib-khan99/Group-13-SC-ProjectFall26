@@ -1,0 +1,3 @@
+order_id|order_no|username|customer_name|phone|house|street|city|area|order_type|order_status|delivery_when|items_total|delivery_charges|discount|final_amount|created_at
+1|OB-20261209-0001|customer|gul g|03212343576|jhkkb79|jhbhk|Islamabad|E-9|Booked for later|Delivered|Thu, 17 Dec 2026 at 09:00 AM|10900.0|150.0|1105.0|9945.0|2026-12-09 00:29:07
+2|OB-20261209-0002|customer|vicky|03333333444|hkbbk76|jkkbk|Islamabad|F-7|Booked for later|Delivered|Thu, 17 Dec 2026 at 09:00 AM|129220.0|100.0|12932.0|116388.0|2026-12-09 00:35:15

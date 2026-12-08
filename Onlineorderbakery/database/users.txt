@@ -1,0 +1,4 @@
+user_id|username|password_hash|full_name
+1|customer|075d9fa1fce3c8dbee6dc1b04d7b51bd96f90016b849598c28ae0e01fcd1a701|Ali Khan
+2|shahzaib|2c801db2f396ad9115a2f076a63d39432da57f0c9907669d9a55d8b06c1a85eb|Shahzaib Khan
+3|staff|10176e7b7b24d317acfcf8d2064cfd2f24e154f7b5a96603077d5ef813d6a6b6|Ahmed Khan
