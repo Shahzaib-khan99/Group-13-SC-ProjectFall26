@@ -2,7 +2,7 @@ import javax.swing.*;
 import java.awt.*;
 
 public class AdminHomeScreen extends BaseScreen {
-    private static final long serialVersionUID = 1L;
+    private static final long serialVersionUID = 1L; 
 
     public AdminHomeScreen() {
         super("Admin Panel", Theme.INDIGO, 0);
