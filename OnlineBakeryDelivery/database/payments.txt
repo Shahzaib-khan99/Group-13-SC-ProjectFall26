@@ -1,0 +1,6 @@
+payment_id|payment_no|order_id|method|details|amount|status|receipt_no|salesman|paid_at
+1|PAY-1796758185798|1|JazzCash|****7543|9945.0|Successful|REC-1796758185798|Ahmed Khan|2026-12-09 00:29:45
+2|PAY-1796758570264|2|JazzCash|****6675|116388.0|Successful|REC-1796758570264|Ahmed Khan|2026-12-09 00:36:10
+3|PAY-1797275317673|3|JazzCash|****5430|3690.0|Successful|REC-1797275317673|Ahmed Khan|2026-12-15 00:08:37
+4|PAY-1797667761335|4|JazzCash|****4556|2835.00|Successful|REC-1797667761335|Ahmed Khan|2026-12-19 13:09:21
+5|PAY-1797964423610|5|JazzCash|****6546|1395.00|Successful|REC-1797964423610|Ahmed Khan|2026-12-22 23:33:43

@@ -1,0 +1,137 @@
+area_id|area_name|zone|delivery_charge|served
+1|E-7|E Sectors|150.0|Y
+2|E-8|E Sectors|150.0|Y
+3|E-9|E Sectors|150.0|Y
+4|E-10|E Sectors|150.0|Y
+5|E-11|E Sectors|150.0|Y
+6|E-12|E Sectors|250.0|Y
+7|E-13|E Sectors|250.0|Y
+8|E-14|E Sectors|250.0|Y
+9|E-15|E Sectors|250.0|Y
+10|E-16|E Sectors|0.0|N
+11|E-17|E Sectors|0.0|N
+12|F-5|F Sectors|100.0|Y
+13|F-6|F Sectors|100.0|Y
+14|F-7|F Sectors|100.0|Y
+15|F-8|F Sectors|100.0|Y
+16|F-9|F Sectors|150.0|Y
+17|F-10|F Sectors|150.0|Y
+18|F-11|F Sectors|150.0|Y
+19|F-12|F Sectors|200.0|Y
+20|F-13|F Sectors|200.0|Y
+21|F-14|F Sectors|200.0|Y
+22|F-15|F Sectors|200.0|Y
+23|F-16|F Sectors|200.0|Y
+24|F-17|F Sectors|0.0|N
+25|G-5|G Sectors|100.0|Y
+26|G-6|G Sectors|100.0|Y
+27|G-7|G Sectors|100.0|Y
+28|G-8|G Sectors|100.0|Y
+29|G-9|G Sectors|150.0|Y
+30|G-10|G Sectors|150.0|Y
+31|G-11|G Sectors|150.0|Y
+32|G-12|G Sectors|200.0|Y
+33|G-13|G Sectors|200.0|Y
+34|G-14|G Sectors|200.0|Y
+35|G-15|G Sectors|200.0|Y
+36|G-16|G Sectors|200.0|Y
+37|G-17|G Sectors|0.0|N
+38|H-8|H Sectors|150.0|Y
+39|H-9|H Sectors|150.0|Y
+40|H-10|H Sectors|150.0|Y
+41|H-11|H Sectors|150.0|Y
+42|H-12|H Sectors|200.0|Y
+43|H-13|H Sectors|200.0|Y
+44|H-14|H Sectors|200.0|Y
+45|H-15|H Sectors|200.0|Y
+46|H-16|H Sectors|200.0|Y
+47|H-17|H Sectors|0.0|N
+48|I-8|I Sectors|150.0|Y
+49|I-9|I Sectors|150.0|Y
+50|I-10|I Sectors|150.0|Y
+51|I-11|I Sectors|150.0|Y
+52|I-12|I Sectors|200.0|Y
+53|I-13|I Sectors|200.0|Y
+54|I-14|I Sectors|200.0|Y
+55|I-15|I Sectors|200.0|Y
+56|I-16|I Sectors|200.0|Y
+57|I-17|I Sectors|300.0|Y
+58|I-18|I Sectors|0.0|N
+59|D-12|D, C and B Sectors|250.0|Y
+60|D-13|D, C and B Sectors|250.0|Y
+61|D-14|D, C and B Sectors|250.0|Y
+62|B-17|D, C and B Sectors|250.0|Y
+63|C-15|D, C and B Sectors|300.0|Y
+64|C-16|D, C and B Sectors|300.0|Y
+65|D-15|D, C and B Sectors|0.0|N
+66|D-16|D, C and B Sectors|0.0|N
+67|D-17|D, C and B Sectors|0.0|N
+68|Blue Area|Central Islamabad|100.0|Y
+69|Aabpara|Central Islamabad|100.0|Y
+70|Melody Market|Central Islamabad|100.0|Y
+71|Jinnah Super Market|Central Islamabad|100.0|Y
+72|Super Market|Central Islamabad|100.0|Y
+73|Zero Point|Central Islamabad|100.0|Y
+74|Centaurus Area|Central Islamabad|100.0|Y
+75|Faisal Mosque Area|Central Islamabad|100.0|Y
+76|Shakarparian|Central Islamabad|150.0|Y
+77|Red Zone|Central Islamabad|0.0|N
+78|Diplomatic Enclave|Central Islamabad|0.0|N
+79|Saidpur Village|Margalla and Northern Areas|200.0|Y
+80|Noorpur Shahan|Margalla and Northern Areas|200.0|Y
+81|Daman-e-Koh|Margalla and Northern Areas|200.0|Y
+82|Shah Allah Ditta|Margalla and Northern Areas|250.0|Y
+83|Pir Sohawa|Margalla and Northern Areas|0.0|N
+84|Margalla Hills National Park|Margalla and Northern Areas|0.0|N
+85|Bani Gala|Housing Societies|250.0|Y
+86|Park Road|Housing Societies|250.0|Y
+87|Chak Shahzad|Housing Societies|250.0|Y
+88|Naval Anchorage|Housing Societies|250.0|Y
+89|Pakistan Town|Housing Societies|250.0|Y
+90|Soan Garden|Housing Societies|250.0|Y
+91|Media Town|Housing Societies|250.0|Y
+92|PWD Housing Society|Housing Societies|250.0|Y
+93|Police Foundation|Housing Societies|250.0|Y
+94|CBR Town|Housing Societies|250.0|Y
+95|Margalla Town|Housing Societies|250.0|Y
+96|Bahria Town Phase 1|Housing Societies|300.0|Y
+97|Bahria Town Phase 2|Housing Societies|300.0|Y
+98|Bahria Town Phase 3|Housing Societies|300.0|Y
+99|Bahria Town Phase 4|Housing Societies|300.0|Y
+100|Bahria Town Phase 5|Housing Societies|300.0|Y
+101|Bahria Town Phase 6|Housing Societies|300.0|Y
+102|Bahria Enclave|Housing Societies|300.0|Y
+103|DHA Phase 1|Housing Societies|300.0|Y
+104|DHA Phase 2|Housing Societies|300.0|Y
+105|DHA Phase 3|Housing Societies|300.0|Y
+106|DHA Phase 4|Housing Societies|300.0|Y
+107|DHA Phase 5|Housing Societies|300.0|Y
+108|Gulberg Greens|Housing Societies|300.0|Y
+109|Gulberg Residencia|Housing Societies|300.0|Y
+110|Kuri Road|Housing Societies|300.0|Y
+111|Lehtrar Road|Housing Societies|300.0|Y
+112|Alipur Farms|Housing Societies|300.0|Y
+113|Top City-1|Housing Societies|300.0|Y
+114|Jinnah Gardens|Housing Societies|300.0|Y
+115|Park Enclave|Housing Societies|300.0|Y
+116|Ghauri Town|Housing Societies|300.0|Y
+117|Shahzad Town|Housing Societies|300.0|Y
+118|Koral Town|Housing Societies|300.0|Y
+119|Zaraj Housing Scheme|Housing Societies|300.0|Y
+120|Mumtaz City|Housing Societies|350.0|Y
+121|Bahria Town Phase 7|Housing Societies|0.0|N
+122|Bahria Town Phase 8|Housing Societies|0.0|N
+123|DHA Valley|Housing Societies|0.0|N
+124|Tarnol|Villages and Outer Areas|250.0|Y
+125|Golra Sharif|Villages and Outer Areas|250.0|Y
+126|Tarlai|Villages and Outer Areas|300.0|Y
+127|Humak|Villages and Outer Areas|300.0|Y
+128|Bhara Kahu|Villages and Outer Areas|300.0|Y
+129|Sangjani|Villages and Outer Areas|300.0|Y
+130|Sihala|Villages and Outer Areas|350.0|Y
+131|Lohi Bher|Villages and Outer Areas|0.0|N
+132|Taramri|Villages and Outer Areas|0.0|N
+133|Sohan|Villages and Outer Areas|0.0|N
+134|Chatta Bakhtawar|Villages and Outer Areas|0.0|N
+135|Nilore|Villages and Outer Areas|0.0|N
+136|Thanda Pani|Villages and Outer Areas|0.0|N

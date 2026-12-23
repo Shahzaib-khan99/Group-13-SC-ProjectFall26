@@ -1,0 +1,6 @@
+order_id|order_no|username|customer_name|phone|house|street|city|area|order_type|order_status|delivery_when|items_total|delivery_charges|discount|final_amount|created_at
+1|OB-20261209-0001|customer|gul g|03212343576|jhkkb79|jhbhk|Islamabad|E-9|Booked for later|Delivered|Thu, 17 Dec 2026 at 09:00 AM|10900.0|150.0|1105.0|9945.0|2026-12-09 00:29:07
+2|OB-20261209-0002|customer|vicky|03333333444|hkbbk76|jkkbk|Islamabad|F-7|Booked for later|Delivered|Thu, 17 Dec 2026 at 09:00 AM|129220.0|100.0|12932.0|116388.0|2026-12-09 00:35:15
+3|OB-20261215-0003|customer|ali ahmed|03009876545|House67|hlihihgctxr|Islamabad|G-8|Booked for later|Delivered|Wed, 23 Dec 2026 at 09:00 AM|4000.0|100.0|410.0|3690.0|2026-12-15 00:07:40
+4|OB-20261219-711400|customer|ASAD|0300-5456754|hi87|iubh|Islamabad|E-8|Placed now|Delivered|Sat, 19 Dec 2026 at 04:30 PM|3000.0|150.0|315.0|2835.0|2026-12-19 13:08:50
+5|OB-20261222-939600|customer|sadam hussain|0300-9876345|house43|bcdbwb|Islamabad|F-6|Placed now|Delivered|Wed, 23 Dec 2026 at 09:00 AM|1450.0|100.0|155.0|1395.0|2026-12-22 23:33:18

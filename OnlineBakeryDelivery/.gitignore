@@ -1,0 +1,7 @@
+out/
+build/
+test-out/
+*.class
+
+database/db.properties
+lib/

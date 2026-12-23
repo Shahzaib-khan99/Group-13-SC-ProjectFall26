@@ -1,0 +1,10 @@
+category_id|category_name
+1|Cakes
+2|Cupcakes
+3|Cookies
+4|Bread
+5|Pastries
+6|Donuts
+7|Biscuits
+8|Brownies
+9|Pies
