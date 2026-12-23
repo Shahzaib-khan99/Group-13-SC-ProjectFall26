@@ -4,7 +4,7 @@ A Java Swing application for an online bakery. The project follows a screen, con
 
 ## Implemented use cases
 
-### Customer screens
+### Customer screens 
 
 - Sign in and create a customer account.
 - View the bakery home screen and navigate to customer workflows.
